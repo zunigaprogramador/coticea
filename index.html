@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cotización - Clínica CEA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #111827;
+        }
+        /* Colores adaptados para un entorno médico/estético */
+        .gradient-bg {
+            /* Tono más profesional y confiable (azul/verde) */
+            background: linear-gradient(135deg, #10B981, #06B6D4); 
+        }
+        .purple-400 {
+             /* Usamos el verde/aqua como color de acento principal */
+            color: #10B981; 
+        }
+        .glow-effect {
+            box-shadow: 0 0 20px rgba(16, 185, 129, 0.4); /* Sombra verde/aqua */
+        }
+        .border-purple-500 {
+            border-color: #06B6D4; /* Borde aqua */
+        }
+        .text-purple-300 {
+            color: #06B6D4; /* Texto aqua */
+        }
+        /* Estilo para el botón de Aceptar Propuesta */
+        #accept-button {
+            background: linear-gradient(135deg, #06B6D4, #10B981);
+        }
+
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-100 flex items-center justify-center min-h-screen p-4">
+
+    <div class="w-full max-w-4xl bg-gray-800 rounded-3xl overflow-hidden shadow-xl glow-effect">
+        
+        <!-- Header - Banner -->
+        <div class="gradient-bg text-white p-8 md:p-12 text-center relative">
+            <!-- Capa oscura sutil -->
+            <div class="absolute inset-0 bg-black opacity-30"></div> 
+            <div class="relative z-10">
+                <div>
+                    <h1 class="text-4xl md:text-5xl font-bold tracking-tight mb-2">Propuesta de Página Web</h1>
+                    <p class="text-xl md:text-2xl font-light">Cirugía Estética Avanzada – CEA</p>
+                </div>
+                <p class="mt-6 text-sm font-light">Preparado por: Marketing y Soluciones Digitales</p>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="p-6 md:p-10">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+                <div>
+                    <h2 class="text-2xl font-semibold text-purple-400 mb-2">Para:</h2>
+                    <p class="text-lg">Clínica CEA</p>
+                    <p class="text-sm">Contacto: Dirección General</p>
+                </div>
+                <div class="text-left md:text-right">
+                    <h2 class="text-2xl font-semibold text-purple-400 mb-2">Fecha:</h2>
+                    <p class="text-lg">Septiembre 30, 2025</p>
+                    <p class="text-sm">Vigencia: 30 días</p>
+                </div>
+            </div>
+
+            <hr class="border-gray-700 my-8" />
+            
+            <!-- Strategic Objectives -->
+            <div class="mb-8">
+                <h2 class="text-3xl font-bold text-gray-100 mb-4">🎯 Objetivos Estratégicos del Proyecto</h2>
+                <ul class="space-y-4 text-gray-300">
+                    <li>
+                        <span class="font-semibold text-purple-300">Sistema de Reservas en Línea</span>
+                        <p>Agenda de citas médicas y consultas de valoración con recordatorios automáticos.</p>
+                    </li>
+                    <li>
+                        <span class="font-semibold text-purple-300">Diseño Web Profesional y Responsivo</span>
+                        <p>Estilo moderno, limpio y adaptado a dispositivos móviles, tablets y PC.</p>
+                    </li>
+                    <li>
+                        <span class="font-semibold text-purple-300">Testimonios y Casos Reales</span>
+                        <p>Sección dedicada a experiencias de pacientes para generar confianza y credibilidad.</p>
+                    </li>
+                    <li>
+                        <span class="font-semibold text-purple-300">Visibilidad Online y SEO</span>
+                        <p>Optimización básica para buscadores con enfoque en "cirugía plástica en Medellín".</p>
+                    </li>
+                    <li>
+                        <span class="font-semibold text-purple-300">Blog Educativo y Contacto Directo</span>
+                        <p>Artículos con tips de cuidado y conexión inmediata vía WhatsApp Business.</p>
+                    </li>
+                </ul>
+            </div>
+
+            <hr class="border-gray-700 my-8" />
+            
+            <!-- Project Summary -->
+            <div class="mb-8">
+                <h2 class="text-3xl font-bold text-gray-100 mb-4">🌐 Un Vistazo al Futuro Sitio de CEA</h2>
+                <p class="text-lg text-gray-400 leading-relaxed mb-4">
+                    La plataforma será la principal carta de presentación online, enfocada en transmitir profesionalismo, confianza y resultados comprobados, facilitando la reserva de citas y la información clara de los procedimientos.
+                </p>
+                
+                <h3 class="text-xl font-semibold text-purple-300 mt-6 mb-2">Frontend: La Vitrina Digital</h3>
+                <ul class="list-disc list-inside space-y-1 text-gray-300 ml-4">
+                    <li>Página de inicio con llamado a la acción "Reservar Cita".</li>
+                    <li>Página de procedimientos (rinoplastia, liposucción, rejuvenecimiento facial, etc.).</li>
+                    <li>Galería de resultados (antes y después) y Testimonios.</li>
+                    <li>Reservas online con disponibilidad de fechas.</li>
+                </ul>
+
+                <h3 class="text-xl font-semibold text-purple-300 mt-6 mb-2">Backend: El Corazón Administrativo</h3>
+                <ul class="list-disc list-inside space-y-1 text-gray-300 ml-4">
+                    <li>Panel de administración amigable.</li>
+                    <li>Gestión de citas y reservas online.</li>
+                    <li>Control de publicaciones en blog y testimonios.</li>
+                </ul>
+            </div>
+
+            <hr class="border-gray-700 my-8" />
+            
+            <!-- Service Plans -->
+            <div class="mb-8">
+                 <h2 class="text-3xl font-bold text-gray-100 mb-4">📦 Plan de Inversión</h2>
+                <div class="bg-gray-700 p-6 rounded-2xl border border-purple-500 hover:scale-105 transition-transform duration-300">
+                    <h3 class="text-2xl font-bold mb-2 text-blue-300">El Plan Incluye</h3>
+                    <!-- La propuesta no especifica un precio, se deja como placeholder -->
+                    <p class="text-3xl font-extrabold mb-4 text-white">
+                        (Precio de acuerdo a numero de requerimientos)
+                    </p>
+                    <ul class="list-disc list-inside space-y-2 text-gray-300">
+                        <li>Sitio web profesional de hasta **10 páginas.</li>
+                        <li>Sistema de reservas en línea** con notificaciones.</li>
+                        <li>Diseño responsivo y adaptado a dispositivos móviles.</li>
+                        <li>Sección de testimonios y **Galería de resultados** (antes/después).</li>
+                        <li>Blog médico para posicionamiento.</li>
+                        <li>Optimización SEO básica.</li>
+                        <li>Integración con redes sociales (Instagram, Facebook, TikTok).</li>
+                        <li>Hosting + dominio por 12 meses.</li>
+                        <li>SSL ilimitado y Copias de seguridad automáticas.</li>
+                        <li>Capacitación al personal para administrar el sitio.</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <hr class="border-gray-700 my-8" />
+            
+            <!-- Optional Services -->
+            <div class="mb-8">
+                <h2 class="text-3xl font-bold text-gray-100 mb-4">📢 Servicios Opcionales: Campañas Digitales</h2>
+                <p class="text-lg text-gray-400 leading-relaxed mb-4">
+                    Además del desarrollo del sitio web, ofrecemos la gestión estratégica de campañas en redes sociales (Facebook, Instagram, TikTok, entre otras). 
+                    Estas campañas están diseñadas para:
+                </p>
+                <ul class="list-disc list-inside space-y-2 text-gray-300 ml-4">
+                    <li>Aumentar la visibilidad de la clínica.</li>
+                    <li>Atraer tráfico cualificado hacia el sitio web.</li>
+                    <li>Generar nuevas oportunidades de clientes interesados en procedimientos estéticos.</li>
+                    <li>Posicionar la marca CEA como una clínica de referencia en cirugía plástica.</li>
+                </ul>
+                <p class="text-lg text-gray-400 leading-relaxed mt-4">
+                    De esta manera, el sitio web no solo será un punto de información y reservas, sino un motor activo de captación de pacientes potenciales.
+                </p>
+            </div>
+            
+            <hr class="border-gray-700 my-8" />
+            
+            <!-- Benefits -->
+            <div class="mb-8">
+                <h2 class="text-3xl font-bold text-gray-100 mb-4">🚀 Beneficios para CEA</h2>
+                <ul class="space-y-4 text-gray-300">
+                    <li><span class="font-semibold text-purple-300">Reservas 24/7</span> desde cualquier dispositivo.</li>
+                    <li><span class="font-semibold text-purple-300">Mayor visibilidad online</span> y posicionamiento como clínica líder en cirugía plástica.</li>
+                    <li><span class="font-semibold text-purple-300">Generación de confianza</span> con testimonios y casos reales.</li>
+                    <li><span class="font-semibold text-purple-300">Escalabilidad</span> para crecer con nuevas secciones o servicios.</li>
+                    <li><span class="font-semibold text-purple-300">Captación de nuevos pacientes</span> a través de campañas en redes sociales (Servicio Opcional).</li>
+                    <li><span class="font-semibold text-purple-300">Mejora de la experiencia del paciente</span> desde el primer contacto.</li>
+                </ul>
+            </div>
+
+            <!-- CTA & Contact -->
+            <div class="text-center mt-12">
+                <p class="text-xl md:text-2xl font-light mb-4">
+                    ¡Estamos listos para consolidar su presencia digital!
+                </p>
+                <a id="accept-button" href="#" class="inline-block text-white font-bold py-4 px-8 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105">
+                    Aceptar Propuesta
+                </a>
+            </div>
+            
+        </div>
+        
+        <!-- Footer -->
+        <div class="p-6 text-center text-gray-400 text-sm">
+            <p>&copy; 2025 Marketing y Soluciones Digitales. Todos los derechos reservados.</p>
+        </div>
+    </div>
+    
+    <!-- Modal -->
+    <div id="success-modal" class="fixed inset-0 bg-gray-900 bg-opacity-75 flex items-center justify-center hidden">
+        <div class="bg-gray-800 p-8 rounded-xl shadow-2xl glow-effect text-center max-w-sm mx-4">
+            <div class="mb-6">
+                <!-- Icono de Checkmark -->
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 text-green-400 mx-auto" viewBox="0 0 20 20" fill="currentColor">
+                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                </svg>
+            </div>
+            <h3 class="text-3xl font-bold text-white mb-4">¡Bien hecho!</h3>
+            <p class="text-lg text-gray-300 mb-6">Comunícate con el asesor para que empiecen a construir tu sitio web.</p>
+            <button id="close-modal-button" class="bg-green-600 text-white font-semibold py-2 px-6 rounded-full hover:bg-green-700 transition-colors">
+                Cerrar
+            </button>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const acceptButton = document.getElementById('accept-button');
+            const modal = document.getElementById('success-modal');
+            const closeModalButton = document.getElementById('close-modal-button');
+
+            if (acceptButton && modal && closeModalButton) {
+                // Muestra el modal al hacer clic en el botón de aceptar
+                acceptButton.addEventListener('click', (event) => {
+                    event.preventDefault(); 
+                    modal.classList.remove('hidden');
+                });
+
+                // Oculta el modal al hacer clic en el botón de cerrar
+                closeModalButton.addEventListener('click', () => {
+                    modal.classList.add('hidden');
+                });
+            }
+        });
+    </script>
+
+</body>
+</html>
